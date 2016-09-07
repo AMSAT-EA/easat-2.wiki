@@ -1,6 +1,6 @@
 EASAT 2 DASHBOARD
 
-Current tasks:
+EA4GQS Current tasks:
 
 - Insert into the beacon message the variable values for temperature, voltaje and currents ->
 Now for testing the message is a fixed string "EASAT2 25 12 010 015". I have to replace the fixed values for the ones
